@@ -1,6 +1,6 @@
-# SARAVANAVEL CRACKERS - Premium Fireworks & Crackers E-Commerce Platform
+# SRI BHAVAN CRACKERS - Premium Fireworks & Crackers E-Commerce Platform
 
-SARAVANAVEL CRACKERS is a premium, festive, high-conversion e-commerce platform designed for selling crackers and fireworks online. Built with modern web technologies, it features an immersive dark theme with glowing firework particle effects, elegant neon colors, gold accents, and a highly responsive layout.
+SRI BHAVAN CRACKERS is a premium, festive, high-conversion e-commerce platform designed for selling crackers and fireworks online. Built with modern web technologies, it features an immersive dark theme with glowing firework particle effects, elegant neon colors, gold accents, and a highly responsive layout.
 
 ## 🚀 Key Features
 
