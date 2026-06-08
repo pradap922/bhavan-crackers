@@ -1,0 +1,9 @@
+{
+  "name": "sparkfest-monorepo",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "admin-panel",
+    "shared"
+  ]
+}
